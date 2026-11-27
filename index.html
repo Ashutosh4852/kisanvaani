@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KisanVaani – Voice-First Krishi & Mandi Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <header class="top-bar">
+      <div class="brand">
+        <span class="logo-icon">🌾</span>
+        <div>
+          <h1>KisanVaani</h1>
+          <p class="subtitle">Aapki Aawaz, Aapki Kheti Ka Saathi</p>
+        </div>
+      </div>
+      <div class="lang-selector">
+        <label for="langSelect">Bhasha:</label>
+        <select id="langSelect" aria-label="Language Selector">
+          <option value="hi-IN" selected>हिन्दी / Hinglish</option>
+          <option value="mr-IN">मराठी (Marathi)</option>
+          <option value="en-IN">Indian English</option>
+        </select>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <div class="voice-hub" id="voiceHub">
+        <div class="status-badge" id="statusBadge">Taiyaar • Bolne ke liye mic dabayein</div>
+
+        <button id="micBtn" class="mic-button" aria-label="Tap to Speak">
+          <span class="pulse-ring"></span>
+          <span class="mic-icon">🎙️</span>
+          <span class="mic-label" id="micLabel">Bolne ke liye dabayein</span>
+        </button>
+
+        <div class="transcript-box" id="transcriptBox">
+          <span class="label">Aapne kaha:</span>
+          <p id="userTranscript" class="placeholder-text">"Aaj Indore mandi mein gehu ka kya bhav hai?"</p>
+        </div>
+
+        <div class="response-box" id="responseBox">
+          <div class="response-header">
+            <span>🔊 KisanVaani Jawab</span>
+            <button id="replayBtn" class="replay-btn" title="Phir se sunein">🔁 Suno</button>
+          </div>
+          <p id="aiResponseText">Namaste Kisan Bhai! Main KisanVaani hoon. Aap mandi ke bhav, mausam, fasal ki bimari, ya sarkari yojana ke baare mein bol kar pooch sakte hain.</p>
+        </div>
+      </div>
+
+      <section class="visual-card-section" id="visualCardSection">
+        <div class="info-card" id="dynamicCard">
+          <div class="card-header">
+            <span class="card-badge" id="cardCategory">📊 LIVE MANDI & KRISHI DASHBOARD</span>
+            <span class="card-time" id="cardLocation">Madhya Pradesh • Today</span>
+          </div>
+          <h2 id="cardTitle">Aaj Ke Pramukh Mandi Bhav (Prati Quintal)</h2>
+          <div class="card-body" id="cardBody">
+            <div class="rate-grid">
+              <div class="rate-item">
+                <span class="crop">🌾 Gehu (Wheat)</span>
+                <span class="price">₹2,480 – ₹2,620</span>
+                <span class="trend up">▲ +₹45 kal se</span>
+              </div>
+              <div class="rate-item">
+                <span class="crop">🌱 Soyabean</span>
+                <span class="price">₹4,650 – ₹4,820</span>
+                <span class="trend up">▲ +₹80 kal se</span>
+              </div>
+              <div class="rate-item">
+                <span class="crop">🧅 Pyaaz (Onion)</span>
+                <span class="price">₹1,850 – ₹2,150</span>
+                <span class="trend down">▼ -₹30 kal se</span>
+              </div>
+              <div class="rate-item">
+                <span class="crop">🍅 Tamatar (Tomato)</span>
+                <span class="price">₹1,400 – ₹1,750</span>
+                <span class="trend up">▲ +₹110 kal se</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="quick-prompts">
+        <h3>⚡ Ek-Tap Voice Test (Demo ke liye bol kar ya tap karke sunein):</h3>
+        <div class="chips-container">
+          <button class="chip" data-query="Aaj Indore mandi mein gehu ka kya bhav hai?">🌾 Indore mandi gehu bhav</button>
+          <button class="chip" data-query="Sehore mandi mein soyabean rate kya chal raha hai?">🌱 Sehore soyabean rate</button>
+          <button class="chip" data-query="Mere tamatar ke patte peele pad rahe hain, kaunsi dawai dalun?">🍃 Tamatar patte peele (Bimari)</button>
+          <button class="chip" data-query="Kal mausam kaisa rahega, barish hogi kya?">🌦️ Kal ka mausam alert</button>
+          <button class="chip" data-query="PM Kisan samman nidhi ki agli kist kab aayegi?">🏛️ PM-KISAN yojana jankari</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>KisanVaani • Voice-First Livelihood Assistant for Bharat • Zero-Key Local Engine</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

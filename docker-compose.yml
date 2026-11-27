@@ -1,0 +1,7 @@
+services:
+  kisanvaani:
+    build: .
+    container_name: kisanvaani-app
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
